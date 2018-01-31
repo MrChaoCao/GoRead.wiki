@@ -29,12 +29,12 @@ HTML
 Note: favorites does not include a GET route because we will have these routes render the api/books/show.json.jbuilder view. See Sample State.
 
 = Frontend Routes
-*/login
-*/signup
-*/feed - book feed, homepage
-*/users/:userId - user profile
-*/chirps/new - create a chirp
-*/read/:readId - read show
-*/read/:readId/edit - update a read
-*/favorite/:favoriteId - favorite show
-*/favorite/:favoriteId/edit - update a favorite
+* /login
+* /signup
+* /feed - book feed, homepage
+* /users/:userId - user profile
+* /chirps/new - create a chirp
+* /read/:readId - read show
+* /read/:readId/edit - update a read
+* /favorite/:favoriteId - favorite show
+* /favorite/:favoriteId/edit - update a favorite
