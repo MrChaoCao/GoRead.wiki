@@ -18,6 +18,15 @@ HTML
 * PATCH /api/books/:id - edit a book
 * DELETE /api/books/:id - remove a book
 
+
+== books
+* GET /api/books - returns relevant books (filtered by data/params)
+* GET /api/books/:id - returns book
+
+== authors
+* GET /api/authors - returns relevant authors (filtered by data/params)
+* GET /api/authors/:id - returns author
+
 == Read
 * POST /api/books/:book_id/read - reads a book
 * DELETE /api/books/:book_id/read - unreads a book
