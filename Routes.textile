@@ -11,6 +11,8 @@ POST /api/session - log in
 DELETE /api/session - log out
 
 Books
+***
+
 GET /api/books - returns relevant books (filtered by data/params)
 GET /api/books/:id - returns book
 ---------Optional--------------
