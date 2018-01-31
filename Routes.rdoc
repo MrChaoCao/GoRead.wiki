@@ -33,7 +33,7 @@ Note: favorites does not include a GET route because we will have these routes r
 * /signup
 * /feed - book feed, homepage
 * /users/:userId - user profile
-* /chirps/new - create a chirp
+* /books/new - create a book
 * /read/:readId - read show
 * /read/:readId/edit - update a read
 * /favorite/:favoriteId - favorite show
