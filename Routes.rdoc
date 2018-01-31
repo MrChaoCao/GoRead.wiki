@@ -19,13 +19,13 @@ HTML
 * DELETE /api/books/:id - remove a book
 
 == Read
-* POST /api/books/:book_id/read - read a book
-* DELETE /api/books/:book_id/read - unread a book
+* POST /api/books/:book_id/read - reads a book
+* DELETE /api/books/:book_id/read - unreads a book
 
 == Favorite
 
-* POST /api/books/:book_id/favorite - favorite a book
-* DELETE /api/books/:book_id/favorite - unfavorite a book
+* POST /api/books/:book_id/favorite - favorites a book
+* DELETE /api/books/:book_id/favorite - unfavorites a book
 
 Note: favorites does not include a GET route because we will have these routes render the api/books/show.json.jbuilder view. See Sample State.
 
