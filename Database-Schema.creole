@@ -2,6 +2,7 @@ Users
 | **Column Name** | **data type** |      **details**      |
 |        id       |    integer    | not null, primary key |
 |     username    |     string    |   not null, indexed   |
+|     email     |     string    |       not null, unique        |
 |     img_url     |     string    |       not null        |
 | password_digest |     string    |       not null        |
 |  session_token  |     string    |       not null        |
@@ -12,10 +13,38 @@ Books
 | **Column Name** | **data type** |      **details**      |
 |        id       |    integer    | not null, primary key |
 |    book_title   |     string    |   not null, indexed   |
+|    author_id    |    integer    |   not null, foreign key  |
 |     img_url     |     string    |       not null        |
+|     description     |     string    |       not null        |
+|    created_at   |    datetime   |       not null        |
+|    updated_at   |    datetime   |       not null        |
+
+Shelves 
+| **Column Name** | **data type** |      **details**      |
+|        id       |    integer    | not null, primary key |
+|    name   |    integer    |   not null, indexed   |
+|    created_at   |    datetime   |       not null        |
+|     user_id     |    integer    | not null, foreign key |
+
+Reviews
+| **Column Name** | **data type** |      **details**      |
+|        id       |    integer    | not null, primary key |
+|    book_id  |    integer    |   not null, foreign key   |
+|     user_id     |    integer    | not null, foreign key |
+|     body     |    text    | not null|
+|     rating     |    integer    | not null |
+Bonus
+Books
+| **Column Name** | **data type** |      **details**      |
 |    author_id    |    integer    |   not null, indexed   |
-|      tag_id     |    integer    |   not null, indexed   |
-|     genre_id    |    integer    |   not null, indexed   |
+|    author_id    |    integer    |   not null, indexed   |
+
+Authors
+| **Column Name** | **data type** |      **details**      |
+|        id       |    integer    | not null, primary key |
+|    author_name   |     string    |   not null, indexed   |
+|     img_url     |     string    |       not null        |
+|    author_id    |    integer    |   not null, foreign key  |
 |    created_at   |    datetime   |       not null        |
 |    updated_at   |    datetime   |       not null        |
 
