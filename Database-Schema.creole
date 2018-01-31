@@ -1,6 +1,5 @@
 Users
-|  Column Name    |   data type   |        details        |
-| -------------   | ------------- | --------------------- |
+| **Column Name** | **data type** |      **details**      |
 |        id       |    integer    | not null, primary key |
 |     username    |     string    |   not null, indexed   |
 |     img_url     |     string    |       not null        |
@@ -10,8 +9,7 @@ Users
 |    updated_at   |    datetime   |       not null        |
 
 Books
-|  Column Name    |   data type   |        details        |
-| -------------   | ------------- | --------------------- |
+| **Column Name** | **data type** |      **details**      |
 |        id       |    integer    | not null, primary key |
 |    book_title   |     string    |   not null, indexed   |
 |     img_url     |     string    |       not null        |
@@ -22,8 +20,7 @@ Books
 |    updated_at   |    datetime   |       not null        |
 
 Genres
-|  Column Name    |   data type   |        details        |
-| -------------   | ------------- | --------------------- |
+| **Column Name** | **data type** |      **details**      |
 |        id       |    integer    | not null, primary key |
 |   genre_title   |     string    |   not null, indexed   |
 |     img_url     |     string    |       not null        |
@@ -31,8 +28,7 @@ Genres
 |    updated_at   |    datetime   |       not null        |
 
 Tags
-|  Column Name    |   data type   |        details        |
-| -------------   | ------------- | --------------------- |
+| **Column Name** | **data type** |      **details**      |
 |        id       |    integer    | not null, primary key |
 |    tags_title   |     string    |   not null, indexed   |
 |     img_url     |     string    |       not null        |
