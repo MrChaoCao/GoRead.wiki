@@ -1,0 +1,33 @@
+=React Component Hierarchy
+
+==Functional Component Hierarchy
+* Root 
+  * App
+    * NavBar
+    * MainPage
+    * Footer 
+
+==NavBar
+*NavBar
+  * Components
+    * SessionButtonsContainer + SessionButtons
+    * State: session
+    * NavButtons
+       * UserProfile
+       * Shelves
+       * BookIndex
+
+==Session
+*SessionFormContainer + SessionForm
+  *Route: {/#/login} and /#/signup
+  *State: /errors.login
+
+==Books
+* /BookIndexContainer + /BookIndex
+  * Route: /#/books
+  * State: /#/books
+* Book Show Container 
+
+==Authors
+
+==Shelves
