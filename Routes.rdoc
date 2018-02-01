@@ -14,37 +14,29 @@ HTML
 == books
 * GET /api/books - returns relevant books (filtered by data/params)
 * GET /api/books/:id - returns book
-* POST /api/books - creates a book
-* PATCH /api/books/:id - edit a book
-* DELETE /api/books/:id - remove a book
 
-
-== books
-* GET /api/books - returns relevant books (filtered by data/params)
-* GET /api/books/:id - returns book
+== reviews
+* GET /api/books/:book_id/reviews - return all reviews for a book
+* POST /api/books/:book_id/reviews - creates a book review
+* PATCH /api/reviews/:id - edit a review
+* DELETE /api/reviews/:id - remove a review
 
 == authors
 * GET /api/authors - returns relevant authors (filtered by data/params)
 * GET /api/authors/:id - returns author
 
-== Read
-* POST /api/books/:book_id/read - reads a book
-* DELETE /api/books/:book_id/read - unreads a book
-
-== Favorite
-
-* POST /api/books/:book_id/favorite - favorites a book
-* DELETE /api/books/:book_id/favorite - unfavorites a book
-
-Note: favorites does not include a GET route because we will have these routes render the api/books/show.json.jbuilder view. See Sample State.
+== shelves
+* GET /api/shelves/:id - returns a single shelf
+* GET /api/shelves - returns a user's shelves
+* POST /api/shelves - create a shelf
+* PATCH /api/shelves/:id - edit a shelf's name
+* DELETE /api/shelves/:id - delete a shelf
 
 = Frontend Routes
 * /login
 * /signup
-* /feed - book feed, homepage
 * /users/:userId - user profile
-* /books/new - create a book
-* /read/:readId - read show
-* /read/:readId/edit - update a read
-* /favorite/:favoriteId - favorite show
-* /favorite/:favoriteId/edit - update a favorite
+* /books - main page, view all games, filter by different parameters
+* /books/:bookId - book show page
+* /shelves - show all user shelves
+* /shelves/:shelfId - show indivudal shelf
