@@ -27,7 +27,14 @@
   * Route: /#/books
   * State: /#/books
 * Book Show Container 
+  * State: book
+  * Route: /#/books/:bookId
+  
+  * button to add to shelf
+  
 
 ==Authors
 
 ==Shelves
+* BookListContainer
+  * state: books 
