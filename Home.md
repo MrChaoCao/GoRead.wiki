@@ -2,7 +2,7 @@ Welcome to the GoRead wiki!
 
 # GoRead Proposal
 
-[GoRead Heroku]() (placeholder)
+[GoRead Heroku](https://goreads.herokuapp.com/) (placeholder)
 
 [MVP List](https://github.com/MrChaoCao/GoRead/wiki/MVP-List)
 [Schema](https://github.com/MrChaoCao/GoRead/wiki/Schema)
